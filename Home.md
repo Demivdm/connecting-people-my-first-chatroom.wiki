@@ -6,4 +6,4 @@ Welkom bij connecting-people-my-first-chatroom wiki. Neem eens een kijkje👀
 
 [Integreren📥](https://github.com/Demivdm/connecting-people-my-first-chatroom/wiki/Integreren%F0%9F%93%A5)
 
-[Deeltaak checkpoint🐣](https://github.com/Demivdm/connecting-people-my-first-chatroom/wiki/Deeltaak-checkpoint%E2%9C%85)
+[Deeltaak checkpoint✅](https://github.com/Demivdm/connecting-people-my-first-chatroom/wiki/Deeltaak-checkpoint%E2%9C%85)
