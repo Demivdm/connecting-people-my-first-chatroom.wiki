@@ -1,5 +1,6 @@
 # Deeltaak checkpoint
 
+
 P: Je combineert aangeboden principes en conventies op het gebied van frontend, interface design en vormgeving om een passende oplossing voor een opdrachtgever te realiseren. 
 
 - Je bent aanwezig bij de gegeven talks. Deze informatie sla je ergens op en kan je later toepassen op je pagina. Je kan verschillende stukken informatie combineren en toepassen op je gemaakte werk.
